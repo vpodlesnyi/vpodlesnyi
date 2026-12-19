@@ -1,10 +1,17 @@
 ### Hey there <img src="https://github.com/VasiliyPodlesniy/PhotoForRepositories/blob/master/hiy.gif" width="30px">, I am Vasilii Podlesnyi  
 
-Hardware engineer with 9+ years across space, marine robotics, energy, IoT and powertrain electronics. I design hardware from scratch or take over existing prototypes, and drive them through NPI to production - most recently a PV smart meter now preparing for mass production at 10,000 units per year. I’ve worked as a sole hardware engineer, as a systems engineer integrating electronics, software and mechanics, and as a technical lead coordinating firmware, mechanical, procurement and certification teams.
+I lead hardware products from prototype through NPI to production.
+
+• 9+ years in hardware engineering across energy, powertrain, marine robotics, and IoT.
+• Led two products through NPI, including a PV smart meter planned for 10,000 units/year.
+• 4× faster from design to tested board, with zero critical errors under my review process.
+• Led 4 engineers and coordinated firmware, mechanical, procurement, and certification teams.
+
+My strength is working across disciplines: I bring the right people into reviews early and catch risks at the start of a project, not halfway through.
 
 ### Connect with me: 
 
-[LinkedIn] | podlesnyielectronics@gmail.com | [Website]
+[LinkedIn] | podlesnyielectronics@gmail.com | [Portfolio]
 
 ### Technical expertise
 | Area | Technology
@@ -26,5 +33,5 @@ Hardware engineer with 9+ years across space, marine robotics, energy, IoT and p
 | Programming Languages | C/C++, C#, Python |
 | Mechanical design | SolidWorks |
 
-[Website]: https://podlesnyielectronics-podlesnyielectroni-1412.wix-site-host.com/
+[Portfolio]: https://podlesnyielectronics.com
 [LinkedIn]: https://www.linkedin.com/in/vpodlesnyi
