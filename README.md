@@ -2,10 +2,10 @@
 
 I lead hardware products from prototype through NPI to production.
 
-• 9+ years in hardware engineering across energy, powertrain, marine robotics, and IoT.
-• Led two products through NPI, including a PV smart meter planned for 10,000 units/year.
-• 4× faster from design to tested board, with zero critical errors under my review process.
-• Led 4 engineers and coordinated firmware, mechanical, procurement, and certification teams.
+• 9+ years in hardware engineering across energy, powertrain, marine robotics, and IoT.<br>
+• Led two products through NPI, including a PV smart meter planned for 10,000 units/year.<br>
+• 4× faster from design to tested board, with zero critical errors under my review process.<br>
+• Led 4 engineers and coordinated firmware, mechanical, procurement, and certification teams.<br>
 
 My strength is working across disciplines: I bring the right people into reviews early and catch risks at the start of a project, not halfway through.
 
